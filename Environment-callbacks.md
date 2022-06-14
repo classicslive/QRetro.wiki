@@ -1,5 +1,3 @@
-# Environment callbacks
-
 libretro environment callbacks are API extensions that the core requests from the frontend, which it can optionally support. QRetro intends to support as many of these as possible.
 
 ## List of libretro environment callbacks
