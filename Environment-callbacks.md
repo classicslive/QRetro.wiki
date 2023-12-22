@@ -34,7 +34,57 @@ libretro environment callbacks are API extensions that the core requests from th
 | 23 | RETRO_ENVIRONMENT_GET_RUMBLE_INTERFACE | ❌ | QRetro | Stubbed; potentially out-of-scope for default gamepad driver, so may only be recorded and emitted as signals. |
 | 24 | RETRO_ENVIRONMENT_GET_INPUT_DEVICE_CAPABILITIES | ❌ | QRetro | Unknown which cores support this. |
 | 25 | RETRO_ENVIRONMENT_GET_SENSOR_INTERFACE | ❔ | QRetroSensors | Gyroscope and accelerometer are supported in code but untested, luminosity can be spoofed. | 
+| 26 | RETRO_ENVIRONMENT_GET_CAMERA_INTERFACE | ❌ | - | Can use [QCamera](https://doc.qt.io/qt-5/qcamera.html#defaultCamera). Unknown which cores support this. |
+| 27 | RETRO_ENVIRONMENT_GET_LOG_INTERFACE | ✔ | QRetroEnvironment | - |
+| 28 | RETRO_ENVIRONMENT_GET_PERF_INTERFACE | ❌ | - | Unknown which cores support this. |
+| 29 | RETRO_ENVIRONMENT_GET_LOCATION_INTERFACE | ❔ | QRetroLocation | Spoofing works using a custom core. Actual location untested. |
+| 30 | RETRO_ENVIRONMENT_GET_CORE_ASSETS_DIRECTORY | ❔ | QRetroDirectories | - |
+| 31 | RETRO_ENVIRONMENT_GET_SAVE_DIRECTORY | ✔ | QRetroDirectories | MelonDS, Dolphin, PCSX2 tested. |
+| 32 | RETRO_ENVIRONMENT_SET_SYSTEM_AV_INFO | ❌ | QRetro | Try PCSX2? |
+| 33 | RETRO_ENVIRONMENT_SET_PROC_ADDRESS_CALLBACK | ❔ | QRetroProcAddress | Supported in code but untested. |
+| 34 | RETRO_ENVIRONMENT_SET_SUBSYSTEM_INFO | ❌ | - | - |
+| 35 | RETRO_ENVIRONMENT_SET_CONTROLLER_INFO | ❌ | - | - | 
+| 36 | RETRO_ENVIRONMENT_SET_MEMORY_MAPS | ❔ | QRetro | Pleasant can be used to test this. |
+| 37 | RETRO_ENVIRONMENT_SET_GEOMETRY | ✔ | QRetro | Dolphin, Swanstation tested on games that change resolution (Star Fox Adventures, Mr. Driller G). |
+| 38 | RETRO_ENVIRONMENT_GET_USERNAME | ✔ | QRetroUsername | Desmume uses this. |
+| 39 | RETRO_ENVIRONMENT_GET_LANGUAGE | ✔ | QRetro | Used for options intl, QUASI88 supports this. |
+| 40 | RETRO_ENVIRONMENT_GET_CURRENT_SOFTWARE_FRAMEBUFFER | ✔ | QRetro | Confirmed usage in a test core. Swanstation previously used this? |
+| 41 | RETRO_ENVIRONMENT_GET_HW_RENDER_INTERFACE | ❌ | - | - | 
+| 42 | RETRO_ENVIRONMENT_SET_SUPPORT_ACHIEVEMENTS | ✔ | QRetro | - |
+| 43 | RETRO_ENVIRONMENT_SET_HW_RENDER_CONTEXT_NEGOTIATION_INTERFACE | ❌ | - | - | 
+| 44 | RETRO_ENVIRONMENT_SET_SERIALIZATION_QUIRKS | ❌ | - | Not experimental | 
+| 44 | RETRO_ENVIRONMENT_SET_HW_SHARED_CONTEXT | ❌ | - | Experimental | 
+| 45 | RETRO_ENVIRONMENT_GET_VFS_INTERFACE | ❌ | - | - | 
+| 46 | RETRO_ENVIRONMENT_GET_LED_INTERFACE | ❌ | - | - | 
 | 47 | RETRO_ENVIRONMENT_GET_AUDIO_VIDEO_ENABLE | ❔ | QRetroAudioVideoEnable | Supported in code but untested. |
-| 48 | RETRO_ENVIRONMENT_GET_MIDI_INTERFACE | ❌ | QRetro | [QMidi](https://github.com/waddlesplash/QMidi) could be used for this. DOSBox may support this? |
+| 48 | RETRO_ENVIRONMENT_GET_MIDI_INTERFACE | ❌ | QRetro | [QMidi](https://github.com/waddlesplash/QMidi) could be used for this. DOSBox may support this? | 
+| 49 | RETRO_ENVIRONMENT_GET_FASTFORWARDING | ❔ | QRetro | Unknown which cores support this. |
+| 50 | RETRO_ENVIRONMENT_GET_TARGET_REFRESH_RATE | ❔ | QRetro | Unknown which cores support this. |
 | 51 | RETRO_ENVIRONMENT_GET_INPUT_BITMASKS | ✔ | QRetro | FCEUmm, PCSX2, Beetle VB, Beetle Saturn, and more support this. |
 | 52 | RETRO_ENVIRONMENT_GET_CORE_OPTIONS_VERSION | ❔ | QRetroOptions | Cores that support options version > 0 should use this. |
+| 53 | RETRO_ENVIRONMENT_SET_CORE_OPTIONS | ✔ | QRetroOptions | Cores with options version > 0 support this. |
+| 54 | RETRO_ENVIRONMENT_SET_CORE_OPTIONS_INTL | ✔ | QRetroOptions | QAUSI88 supports this. |
+| 55 | RETRO_ENVIRONMENT_SET_CORE_OPTIONS_DISPLAY | ❔ | QRetroOptions | - |
+| 56 | RETRO_ENVIRONMENT_GET_PREFERRED_HW_RENDER | ✔ | QRetro | PCSX2, PPSSPP support this. |
+| 57 | RETRO_ENVIRONMENT_GET_DISK_CONTROL_INTERFACE_VERSION | ❌ | - | - |
+| 58 | RETRO_ENVIRONMENT_SET_DISK_CONTROL_EXT_INTERFACE | ❌ | - | - |
+| 59 | RETRO_ENVIRONMENT_GET_MESSAGE_INTERFACE_VERSION | ❌ | QRetro | Unknown which cores support this. |
+| 60 | RETRO_ENVIRONMENT_SET_MESSAGE_EXT | ❌ | QRetro | Unknown which cores support this. |
+| 61 | RETRO_ENVIRONMENT_GET_INPUT_MAX_USERS | ❌ | QRetro | Unknown which cores support this. |
+| 62 | RETRO_ENVIRONMENT_SET_AUDIO_BUFFER_STATUS_CALLBACK | ❌ | QRetroAudio | Unknown which cores support this. |
+| 63 | RETRO_ENVIRONMENT_SET_MINIMUM_AUDIO_LATENCY | ❌ | QRetroAudio | Unknown which cores support this. |
+| 64 | RETRO_ENVIRONMENT_SET_FASTFORWARDING_OVERRIDE | ❔ | QRetro | Unknown which cores support this. |
+| 65 | RETRO_ENVIRONMENT_SET_CONTENT_INFO_OVERRIDE | ❌ | - | Unknown which cores support this. |
+| 66 | RETRO_ENVIRONMENT_GET_GAME_INFO_EXT | ❌ | - | Unknown which cores support this. |
+| 67 | RETRO_ENVIRONMENT_SET_CORE_OPTIONS_V2 | ❌ | QRetroOptions | - |
+| 68 | RETRO_ENVIRONMENT_SET_CORE_OPTIONS_V2_INTL | ❌ | QRetroOptions | - |
+| 69 | RETRO_ENVIRONMENT_SET_CORE_OPTIONS_UPDATE_DISPLAY_CALLBACK | ❌ | QRetroOptions | - |
+| 70 | RETRO_ENVIRONMENT_SET_VARIABLE | ❔ | QRetroOptions | - |
+| 71 | RETRO_ENVIRONMENT_GET_THROTTLE_STATE | ❌ | - | - |
+| 72 | RETRO_ENVIRONMENT_GET_SAVESTATE_CONTEXT | ❌ | - | - |
+| 73 | RETRO_ENVIRONMENT_GET_HW_RENDER_CONTEXT_NEGOTIATION_INTERFACE_SUPPORT | ❌ | - | - |
+| 74 | RETRO_ENVIRONMENT_GET_JIT_CAPABLE | ❔ | QRetro | Unknown which cores support this. |
+| 75 | RETRO_ENVIRONMENT_GET_MICROPHONE_INTERFACE | ❌ | - | - |
+| 76 | Deprecated | - | -| - |
+| 77 | RETRO_ENVIRONMENT_GET_DEVICE_POWER | ❌ | - | - |
+| 78 | RETRO_ENVIRONMENT_SET_NETPACKET_INTERFACE | ❌ | - | - |
