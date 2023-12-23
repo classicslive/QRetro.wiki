@@ -40,6 +40,11 @@ Very good. Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRON
 
 Perfect.
 
+# Genesis Plus GX
+<img src="https://github.com/classicslive/QRetro/assets/33245078/29544781-1342-41f2-9f44-64bcf40f6278" height="256">
+
+Perfect.
+
 # MelonDS DS
 https://github.com/classicslive/QRetro/assets/33245078/da4c16e2-3e04-4b7d-afaf-7268ad72a414
 
