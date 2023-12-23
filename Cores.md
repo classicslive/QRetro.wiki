@@ -57,6 +57,15 @@ CGSH_OpenGL_Libretro::InitializeImpl
 Error: Missing GL version
 ```
 
+# Powder Toy, The
+
+Crashes. Potentially just a directory issue.
+
+```
+terminate called after throwing an instance of 'ParseException'
+  what():  Invalid save format
+```
+
 # PPSSPP
 
 Crashes. Needs FBO to be setup in the correct context.
