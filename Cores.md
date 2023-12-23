@@ -1,0 +1,18 @@
+# Dolphin
+<img src="https://github.com/classicslive/QRetro/assets/33245078/1092365d-6fca-4f0c-99a8-37415826a81f" height="384">
+<img src="https://github.com/classicslive/QRetro/assets/33245078/119c4f5d-2f3c-43a5-a4dc-a4c86399731c" height="384">
+
+Relies on GPU hardware access, using OpenGL, DirectX, etc.
+
+# EasyRPG
+<img src="https://github.com/classicslive/QRetro/assets/33245078/151d5111-202e-4a02-8171-b98433bf5130" height="384">
+
+Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK.
+
+# FCEUmm
+<img src="https://github.com/classicslive/QRetro/assets/33245078/cb5230d4-bf5c-4879-bbcf-18ce8715dcbf" height="384">
+
+# MelonDS DS
+https://github.com/classicslive/QRetro/assets/33245078/da4c16e2-3e04-4b7d-afaf-7268ad72a414
+
+Uses microphone interface
