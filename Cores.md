@@ -18,12 +18,12 @@ Good. Relies on GPU hardware access, using OpenGL, DirectX, etc.
 # DOSBox Pure
 <img src="https://github.com/classicslive/QRetro/assets/33245078/1f81afec-9819-450e-9daf-51955f8f7c2e" height="256">
 
-Ok. Emulation timing seems slightly incorrect.
+Ok. Emulation timing seems slightly incorrect. Needs further MIDI testing.
 
 # EasyRPG
 <img src="https://github.com/classicslive/QRetro/assets/33245078/151d5111-202e-4a02-8171-b98433bf5130" height="256">
 
-Very good. Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK.
+Very good. Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK. Needs further MIDI testing.
 
 # FCEUmm
 <img src="https://github.com/classicslive/QRetro/assets/33245078/cb5230d4-bf5c-4879-bbcf-18ce8715dcbf" height="256">
