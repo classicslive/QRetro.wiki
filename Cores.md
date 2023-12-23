@@ -1,43 +1,47 @@
 # Citra
-<img src="https://github.com/classicslive/QRetro/assets/33245078/ce3a4f5c-d3c3-481e-93cc-c8ec590feb3b" height="256">
+<img src="https://github.com/classicslive/QRetro/assets/33245078/b0c24cae-bca0-4bee-aecd-290cf673624c" height="256">
+<img src="https://github.com/classicslive/QRetro/assets/33245078/c5c676cf-10ce-47d7-9c04-3ad74c8fe436" height="256">
 
-Erratically paints directly to the window. Needs FBO to be setup in the correct context
+Very good.
 
 # Dolphin
 <img src="https://github.com/classicslive/QRetro/assets/33245078/1092365d-6fca-4f0c-99a8-37415826a81f" height="256">
 <img src="https://github.com/classicslive/QRetro/assets/33245078/119c4f5d-2f3c-43a5-a4dc-a4c86399731c" height="256">
 
-Relies on GPU hardware access, using OpenGL, DirectX, etc.
+Good. Relies on GPU hardware access, using OpenGL, DirectX, etc.
 
 # DOSBox Pure
 <img src="https://github.com/classicslive/QRetro/assets/33245078/1f81afec-9819-450e-9daf-51955f8f7c2e" height="256">
 
-Emulation timing seems slightly incorrect
+Ok. Emulation timing seems slightly incorrect.
 
 # EasyRPG
 <img src="https://github.com/classicslive/QRetro/assets/33245078/151d5111-202e-4a02-8171-b98433bf5130" height="256">
 
-Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK.
+Very good. Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK.
 
 # FCEUmm
 <img src="https://github.com/classicslive/QRetro/assets/33245078/cb5230d4-bf5c-4879-bbcf-18ce8715dcbf" height="256">
 
+Perfect.
+
 # MelonDS DS
 https://github.com/classicslive/QRetro/assets/33245078/da4c16e2-3e04-4b7d-afaf-7268ad72a414
 
-Uses microphone interface
+Very good. Uses microphone interface.
 
 # Snes9X
 
 <img src="https://github.com/classicslive/QRetro/assets/33245078/b3c18e8c-ead4-4b3d-88b2-020a802000d1" height="256">
+
+Perfect.
 
 # PCSX2
 <img src="https://github.com/classicslive/QRetro/assets/33245078/caa0aa89-fe57-481b-936f-334a17c9ab29" height="256">
 <img src="https://github.com/classicslive/QRetro/assets/33245078/8c543893-a6e1-4fcf-b162-cf581ea9b236" height="256">
 <img src="https://github.com/classicslive/QRetro/assets/33245078/12a8fd24-7014-4d84-aef3-f07899a39db6" height="256">
 
-
-Functional, but variable-resolution games do not display correctly in all contexts
+Bad. Variable-resolution games do not display correctly in all contexts
 
 # PPSSPP
 
