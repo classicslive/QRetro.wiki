@@ -1,12 +1,12 @@
 libretro environment callbacks are API extensions that the core requests from the frontend, which it can optionally support. QRetro intends to support as many of these as possible.
 
-## List of libretro environment callbacks
-### Key
+# Key
 - ✔ Supported and tested
 - ❔ Supported in code, but untested
 - ⚠ Partially supported
 - ❌ Unsupported
-### QRetro support status
+
+# QRetro support status
 | ID | Symbol | Status | Module | Comments / Examples |
 | - | - | - | - | - |
 | 1 | RETRO_ENVIRONMENT_SET_ROTATION | ✔ | QRetro | MAME sets this during load_game and, for example, mario.zip displays correctly. |
