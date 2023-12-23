@@ -1,3 +1,8 @@
+# Citra
+<img src="https://github.com/classicslive/QRetro/assets/33245078/ce3a4f5c-d3c3-481e-93cc-c8ec590feb3b" height="384">
+
+Erratically paints directly to the window. Needs FBO to be setup in the correct context
+
 # Dolphin
 <img src="https://github.com/classicslive/QRetro/assets/33245078/1092365d-6fca-4f0c-99a8-37415826a81f" height="384">
 <img src="https://github.com/classicslive/QRetro/assets/33245078/119c4f5d-2f3c-43a5-a4dc-a4c86399731c" height="384">
@@ -33,3 +38,7 @@ Uses microphone interface
 
 
 Functional, but variable-resolution games do not display correctly in all contexts
+
+# PPSSPP
+
+Crashes. Needs FBO to be setup in the correct context
