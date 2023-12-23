@@ -55,7 +55,7 @@ libretro environment callbacks are API extensions that the core requests from th
 | 44 | RETRO_ENVIRONMENT_SET_SERIALIZATION_QUIRKS | ❌ | - | Not experimental | 
 | 44 | RETRO_ENVIRONMENT_SET_HW_SHARED_CONTEXT | ❌ | - | Experimental | 
 | 45 | RETRO_ENVIRONMENT_GET_VFS_INTERFACE | ❌ | - | - | 
-| 46 | RETRO_ENVIRONMENT_GET_LED_INTERFACE | ❌ | - | - | 
+| 46 | RETRO_ENVIRONMENT_GET_LED_INTERFACE | ✔ | QRetroLed | - | 
 | 47 | RETRO_ENVIRONMENT_GET_AUDIO_VIDEO_ENABLE | ❔ | QRetroAudioVideoEnable | Supported in code but untested. |
 | 48 | RETRO_ENVIRONMENT_GET_MIDI_INTERFACE | ⚠ | QRetro | [QMidi](https://github.com/waddlesplash/QMidi) is used for this. Needs further testing. | 
 | 49 | RETRO_ENVIRONMENT_GET_FASTFORWARDING | ❔ | QRetro | Unknown which cores support this. |
