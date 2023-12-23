@@ -29,8 +29,8 @@ libretro environment callbacks are API extensions that the core requests from th
 | 18 | RETRO_ENVIRONMENT_SET_SUPPORT_NO_GAME | ❔ | QRetro | Press F, QUASI88 support this. Need testing. |
 | 19 | RETRO_ENVIRONMENT_GET_LIBRETRO_PATH | ❔ | QRetroDirectories | - |
 | 20 | Deprecated | - | - | - |
-| 21 | RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK | ❌ | QRetro | [nogg-libretro](https://github.com/kivutar/nogg-libretro) appears to support this. |
-| 22 | RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK | ❌ | QRetro | Unknown which cores support this. |
+| 21 | RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK | ⚠ | QRetro | Supported, but just returns a static value. Tested with EasyRPG. [nogg-libretro](https://github.com/kivutar/nogg-libretro) appears to support this. |
+| 22 | RETRO_ENVIRONMENT_SET_AUDIO_CALLBACK | ✔ | QRetro | Tested with EasyRPG. |
 | 23 | RETRO_ENVIRONMENT_GET_RUMBLE_INTERFACE | ❌ | QRetro | Stubbed; potentially out-of-scope for default gamepad driver, so may only be recorded and emitted as signals. |
 | 24 | RETRO_ENVIRONMENT_GET_INPUT_DEVICE_CAPABILITIES | ❌ | QRetro | Unknown which cores support this. |
 | 25 | RETRO_ENVIRONMENT_GET_SENSOR_INTERFACE | ❔ | QRetroSensors | Gyroscope and accelerometer are supported in code but untested, luminosity can be spoofed. | 
@@ -57,7 +57,7 @@ libretro environment callbacks are API extensions that the core requests from th
 | 45 | RETRO_ENVIRONMENT_GET_VFS_INTERFACE | ❌ | - | - | 
 | 46 | RETRO_ENVIRONMENT_GET_LED_INTERFACE | ❌ | - | - | 
 | 47 | RETRO_ENVIRONMENT_GET_AUDIO_VIDEO_ENABLE | ❔ | QRetroAudioVideoEnable | Supported in code but untested. |
-| 48 | RETRO_ENVIRONMENT_GET_MIDI_INTERFACE | ❌ | QRetro | [QMidi](https://github.com/waddlesplash/QMidi) could be used for this. DOSBox may support this? | 
+| 48 | RETRO_ENVIRONMENT_GET_MIDI_INTERFACE | ⚠ | QRetro | [QMidi](https://github.com/waddlesplash/QMidi) is used for this. Needs further testing. | 
 | 49 | RETRO_ENVIRONMENT_GET_FASTFORWARDING | ❔ | QRetro | Unknown which cores support this. |
 | 50 | RETRO_ENVIRONMENT_GET_TARGET_REFRESH_RATE | ❔ | QRetro | Unknown which cores support this. |
 | 51 | RETRO_ENVIRONMENT_GET_INPUT_BITMASKS | ✔ | QRetro | FCEUmm, PCSX2, Beetle VB, Beetle Saturn, and more support this. |
@@ -84,7 +84,7 @@ libretro environment callbacks are API extensions that the core requests from th
 | 72 | RETRO_ENVIRONMENT_GET_SAVESTATE_CONTEXT | ❌ | - | - |
 | 73 | RETRO_ENVIRONMENT_GET_HW_RENDER_CONTEXT_NEGOTIATION_INTERFACE_SUPPORT | ❌ | - | - |
 | 74 | RETRO_ENVIRONMENT_GET_JIT_CAPABLE | ❔ | QRetro | Unknown which cores support this. |
-| 75 | RETRO_ENVIRONMENT_GET_MICROPHONE_INTERFACE | ❌ | - | - |
+| 75 | RETRO_ENVIRONMENT_GET_MICROPHONE_INTERFACE | ✔ | QRetroMicrophone | MelonDSDS uses this. |
 | 76 | Deprecated | - | -| - |
 | 77 | RETRO_ENVIRONMENT_GET_DEVICE_POWER | ❌ | - | - |
 | 78 | RETRO_ENVIRONMENT_SET_NETPACKET_INTERFACE | ❌ | - | - |
