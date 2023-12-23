@@ -1,3 +1,8 @@
+# bsnes
+<img src="https://github.com/classicslive/QRetro/assets/33245078/f7d53bbb-da87-4865-b521-047106faf9bc" height="256">
+
+Very good. Needs retro_load_game_special support.
+
 # Citra
 <img src="https://github.com/classicslive/QRetro/assets/33245078/b0c24cae-bca0-4bee-aecd-290cf673624c" height="256">
 <img src="https://github.com/classicslive/QRetro/assets/33245078/c5c676cf-10ce-47d7-9c04-3ad74c8fe436" height="256">
