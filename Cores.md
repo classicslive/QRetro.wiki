@@ -48,6 +48,15 @@ Perfect.
 
 Bad. Variable-resolution games do not display correctly in all contexts
 
+# Play!
+
+Crashes.
+
+```
+CGSH_OpenGL_Libretro::InitializeImpl
+Error: Missing GL version
+```
+
 # PPSSPP
 
 Crashes. Needs FBO to be setup in the correct context
