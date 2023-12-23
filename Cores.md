@@ -1,3 +1,13 @@
+# 2048
+Crashes. Potential culprit is invalid audio setup.
+```
+Sound variables
+  Frequency: 0.000000
+  Core FPS: 60.000000, Emulator FPS: 60.000000
+  Speed Adjustment: 1.000000
+QAudioOutput: open error, invalid format.
+```
+
 # bsnes
 <img src="https://github.com/classicslive/QRetro/assets/33245078/f7d53bbb-da87-4865-b521-047106faf9bc" height="256">
 
