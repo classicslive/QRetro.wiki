@@ -4,6 +4,11 @@
 
 Relies on GPU hardware access, using OpenGL, DirectX, etc.
 
+# DOSBox Pure
+<img src="https://github.com/classicslive/QRetro/assets/33245078/1f81afec-9819-450e-9daf-51955f8f7c2e" height="384">
+
+Emulation timing seems slightly incorrect
+
 # EasyRPG
 <img src="https://github.com/classicslive/QRetro/assets/33245078/151d5111-202e-4a02-8171-b98433bf5130" height="384">
 
@@ -16,6 +21,10 @@ Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AU
 https://github.com/classicslive/QRetro/assets/33245078/da4c16e2-3e04-4b7d-afaf-7268ad72a414
 
 Uses microphone interface
+
+# Snes9X
+
+<img src="https://github.com/classicslive/QRetro/assets/33245078/b3c18e8c-ead4-4b3d-88b2-020a802000d1" height="384">
 
 # PCSX2
 <img src="https://github.com/classicslive/QRetro/assets/33245078/caa0aa89-fe57-481b-936f-334a17c9ab29" height="384">
