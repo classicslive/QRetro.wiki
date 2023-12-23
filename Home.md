@@ -1,1 +1,1 @@
-QRetro is a libretro frontend with the goal of being feature-complete and extensible.
+QRetro is a libretro frontend with the goal of being feature-complete and extensible. These wiki pages catalog whether features are supported or not.
