@@ -8,6 +8,11 @@ Sound variables
 QAudioOutput: open error, invalid format.
 ```
 
+# Beetle Saturn
+<img src="https://github.com/classicslive/QRetro/assets/33245078/9bd652d7-b685-454a-b2ff-3b8957cc5857" height="256">
+
+Very good.
+
 # bsnes
 <img src="https://github.com/classicslive/QRetro/assets/33245078/f7d53bbb-da87-4865-b521-047106faf9bc" height="256">
 
