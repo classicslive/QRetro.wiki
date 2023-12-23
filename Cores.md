@@ -1,12 +1,7 @@
 # 2048
-Crashes. Potential culprit is invalid audio setup.
-```
-Sound variables
-  Frequency: 0.000000
-  Core FPS: 60.000000, Emulator FPS: 60.000000
-  Speed Adjustment: 1.000000
-QAudioOutput: open error, invalid format.
-```
+<img src="https://github.com/classicslive/QRetro/assets/33245078/f1e62d2b-035e-4797-bf4e-f6647ae331e9" height="256">
+
+Very good. Requires support for cores providing 0 as audio frequency ([de69522](https://github.com/classicslive/QRetro/commit/de695225cfe43a64cf58f4c1760b6a6286dccdc6))
 
 # Beetle Saturn
 <img src="https://github.com/classicslive/QRetro/assets/33245078/9bd652d7-b685-454a-b2ff-3b8957cc5857" height="256">
