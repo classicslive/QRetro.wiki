@@ -73,3 +73,9 @@ Crashes. Needs FBO to be setup in the correct context.
 ```
 (../GPU/GPU.cpp:GPU_Init:67): [draw || gpuCore == GPUCORE_SOFTWARE] (menu, 0.1s) Assert!
 ```
+
+# SwanStation
+<img src="https://github.com/classicslive/QRetro/assets/33245078/adba58bb-e612-4244-83f1-2c834e495c95" height="256">
+<img src="https://github.com/classicslive/QRetro/assets/33245078/f1f09953-ef9f-4fba-9649-a4834508e881" height="256">
+
+Very good on older binaries, bad on current ones. Scaling was broken at some point.
