@@ -16,3 +16,11 @@ Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRONMENT_SET_AU
 https://github.com/classicslive/QRetro/assets/33245078/da4c16e2-3e04-4b7d-afaf-7268ad72a414
 
 Uses microphone interface
+
+# PCSX2
+<img src="https://github.com/classicslive/QRetro/assets/33245078/caa0aa89-fe57-481b-936f-334a17c9ab29" height="384">
+<img src="https://github.com/classicslive/QRetro/assets/33245078/8c543893-a6e1-4fcf-b162-cf581ea9b236" height="384">
+<img src="https://github.com/classicslive/QRetro/assets/33245078/12a8fd24-7014-4d84-aef3-f07899a39db6" height="384">
+
+
+Functional, but variable-resolution games do not display correctly in all contexts
