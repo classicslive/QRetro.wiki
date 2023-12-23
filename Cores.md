@@ -59,7 +59,7 @@ Error: Missing GL version
 
 # Powder Toy, The
 
-Crashes. Potentially just a directory issue.
+startCore returns false. Potentially just a directory issue.
 
 ```
 terminate called after throwing an instance of 'ParseException'
