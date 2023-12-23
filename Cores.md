@@ -59,4 +59,8 @@ Error: Missing GL version
 
 # PPSSPP
 
-Crashes. Needs FBO to be setup in the correct context
+Crashes. Needs FBO to be setup in the correct context.
+
+```
+(../GPU/GPU.cpp:GPU_Init:67): [draw || gpuCore == GPUCORE_SOFTWARE] (menu, 0.1s) Assert!
+```
