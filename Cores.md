@@ -78,13 +78,9 @@ Error: Missing GL version
 ```
 
 # Powder Toy, The
+<img src="https://github.com/classicslive/QRetro/assets/33245078/0cc1ffc1-a42b-42c0-b78b-cc769ee7d5a1" height="256">
 
-startCore returns false. Potentially just a directory issue.
-
-```
-terminate called after throwing an instance of 'ParseException'
-  what():  Invalid save format
-```
+Very good.
 
 # PPSSPP
 
