@@ -34,7 +34,7 @@ libretro environment callbacks are API extensions that the core requests from th
 | 23 | RETRO_ENVIRONMENT_GET_RUMBLE_INTERFACE | ❌ | QRetro | Stubbed; potentially out-of-scope for default gamepad driver, so may only be recorded and emitted as signals. |
 | 24 | RETRO_ENVIRONMENT_GET_INPUT_DEVICE_CAPABILITIES | ❌ | QRetro | Unknown which cores support this. |
 | 25 | RETRO_ENVIRONMENT_GET_SENSOR_INTERFACE | ❔ | QRetroSensors | Gyroscope and accelerometer are supported in code but untested, luminosity can be spoofed. | 
-| 26 | RETRO_ENVIRONMENT_GET_CAMERA_INTERFACE | ❌ | - | Can use [QCamera](https://doc.qt.io/qt-5/qcamera.html#defaultCamera). Unknown which cores support this. |
+| 26 | RETRO_ENVIRONMENT_GET_CAMERA_INTERFACE | ⚠ | QRetroCamera | Only spoofing is available by passing an image; camera code is available but disabled. Unknown which cores support this. |
 | 27 | RETRO_ENVIRONMENT_GET_LOG_INTERFACE | ✔ | QRetroEnvironment | - |
 | 28 | RETRO_ENVIRONMENT_GET_PERF_INTERFACE | ❌ | - | Unknown which cores support this. |
 | 29 | RETRO_ENVIRONMENT_GET_LOCATION_INTERFACE | ❔ | QRetroLocation | Spoofing works using a custom core. Actual location untested. |
@@ -86,5 +86,5 @@ libretro environment callbacks are API extensions that the core requests from th
 | 74 | RETRO_ENVIRONMENT_GET_JIT_CAPABLE | ❔ | QRetro | Unknown which cores support this. |
 | 75 | RETRO_ENVIRONMENT_GET_MICROPHONE_INTERFACE | ✔ | QRetroMicrophone | MelonDSDS uses this. |
 | 76 | Deprecated | - | -| - |
-| 77 | RETRO_ENVIRONMENT_GET_DEVICE_POWER | ❌ | - | - |
+| 77 | RETRO_ENVIRONMENT_GET_DEVICE_POWER | ❔ | QRetroDevicePower | Supported but untested, as it relies on Qt Mobility. |
 | 78 | RETRO_ENVIRONMENT_SET_NETPACKET_INTERFACE | ❌ | - | - |
