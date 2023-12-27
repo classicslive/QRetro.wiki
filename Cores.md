@@ -40,6 +40,11 @@ Very good. Relies on RETRO_ENVIRONMENT_SET_FRAME_TIME_CALLBACK and RETRO_ENVIRON
 
 Perfect.
 
+# Flycast
+<img src="https://github.com/classicslive/QRetro/assets/33245078/d8c38bac-4cdb-444f-bf59-2793fd79122a" height="256">
+
+Very good. Changing internal resolution currently does not work.
+
 # Genesis Plus GX
 <img src="https://github.com/classicslive/QRetro/assets/33245078/29544781-1342-41f2-9f44-64bcf40f6278" height="256">
 
